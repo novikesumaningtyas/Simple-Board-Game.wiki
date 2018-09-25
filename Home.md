@@ -1,7 +1,7 @@
 Welcome to the Simple-Board-Game wiki!
 
-Hi! I made this for fulfill my assignment, 
-made it on BlueJ, here's the assignment requirement:
+Hi! I made this for fulfill my **Java** assignment, 
+made it on **BlueJ**, here's the assignment requirement:
 
 ## **Specification**
 
@@ -14,27 +14,42 @@ For this assignment, the program will only handle TWO players. It will keep trac
 ## **Program Logic**
 The Board Game begins by displaying a menu with the following options :
 
--------------------------------
+=-=-=-=-=--=-=-=-=--=-=-=-=-=-=-=
+
 Welcome to the Simple Board Game
---------------------------------
+
+=-=-=-=-=--=-=-=-=--=-=-=-=-=-=-=
+
 (1) Start/Restart a Game
+
 (2) Play One Round
+
 (3) Display Players' Positions
+
 (4) Display Game Help
+
 (5) Exit Game
+
 Choose an option :
 
 
 **Option (1)** starts a new Game, and asks the user to enter 2 names for the "players". A player’s name must not be blank, but may contain spaces. If this option is chosen again after the players have already been set up, 2 "new" players are set up (ie. with 2 new names, and both their starting positions set to 0). Note that the new players replace the previous players – there are only ever two players at any one time.
 
 **Option (2)** simulates a “dice roll” operation. When this option is chosen, the computer generates 2 random numbers between 1-6 (ie. simulating a 6-sided dice), one for each player. It then updates both players' positions accordingly. The rules for each "round" are as follows :
+
  if both players reach position 50 or more at the same time, the game is a Draw
 o note that both players can reach over 50 at the same time, since for each round, a dice is thrown for each player, before a winner is decided
+
  a player is considered a winner if he reaches position 50 or more, and the other player has not reached 50
+
  if any player reaches the special positions 11/22/33/44, he will be penalised, by having 5 subtracted from his current position
+
  after each round, the players’ positions are printed on screen (with the winner shown if the game is finished, or when there is a Draw)
+
  when one player wins (or when there is a Draw), this is regarded as the end of the game. If the user selects Option (2) again, the program should simply show him the final results and ask him to select Option (1) instead (to restart a game).
 
 **Option (3)** displays the current players' positions (both players).
+
 **Option (4)** displays some brief instructions regarding game play.
+
 **Option (5)** exits the program.
